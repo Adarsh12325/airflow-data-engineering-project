@@ -2,7 +2,7 @@
 
 ##  Project Overview
 
-This project demonstrates an end-to-end **Data Engineering pipeline using Apache Airflow**. It covers data ingestion, transformation, export, conditional workflows, failure handling, notifications, and automated testing. The project is designed to meet typical academic / assignment submission requirements and follows best practices used in real-world Airflow implementations.
+This project demonstrates an end-to-end **Data Engineering pipeline using Apache Airflow**. It covers data ingestion, transformation, export, conditional workflows, failure handling, notifications, and automated testing. The project follows best practices used in real-world Airflow implementations.
 
 ---
 
